@@ -3,16 +3,16 @@
 <!-- If you used Canva to make your icon and don't want to pay for a background remover, you can use the website https://www.remove.bg/ to do so -->
 <p align="center">
   <img alt="Template Logo" src="media/logos/Transparent Version.png" width="" height="350" />
-  <h1 align="center">AI Gym Bro</h1>
-  <p align="center">A project for ... by team ... </p>
+  <h1 align="center">AI Gym Buddy</h1>
+  <p align="center">A project for ... by team JMJ </p>
 </p>
 <!-- the emojis are not set in stone! If you'd like you can remove them entirely or select your own from https://gist.github.com/rxaviers/7360908 you are welcome to -->
 
 ## :loudspeaker: About
-The objective of the workshop is  ...
+The objective of the workshop is to teach students how proper prompt engineering can affect AI results, as well as teaching all people about fitness.
 <!-- You can look at other TAP projects if you need a better idea of how to describe your workshops objectives -->
 
-This workshop has participants do ...
+This workshop has participants choose their AI coach voice and answer four questions relating to fitness. At the end, the participants will format their answers into a prompt that can either be spoken to or typed into the AI.
 
 ## :bulb: Project Information
 <!-- 
@@ -50,15 +50,14 @@ You can select from a range of audiences or a single auidience. Examples:
 > (From left to right: Batman,  Wonder Woman, Superman.)
 <!-- replace with full names of your team members -->
 
-* Team Member 1
-* Team Member 2
-* Team Member 3
-* Team Member 4
+* Joshua Zepeda
+* Myron Fonrose
+* Jamaal Simmons
 
 ## :mortar_board: Advisors
 <!-- name of the two professors overseeing your TAP class -->
-* Dr. John Doe
-* Dr. Jane Doe
+* Dr. Cindy Robertson
+* Dr. Anca
 
 
 ## :page_with_curl: Project Description
