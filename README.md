@@ -51,7 +51,7 @@ You can select from a range of audiences or a single auidience. Examples:
 <!-- replace with full names of your team members -->
 
 * Joshua Zepeda
-* Myron Fonrose
+* Myran Fonrose
 * Jamaal Simmons
 
 ## :mortar_board: Advisors
