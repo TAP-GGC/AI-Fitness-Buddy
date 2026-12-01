@@ -103,14 +103,6 @@ If you're interested in more workshops that utilize Scratch, check out [Space Me
 [Click here to open our app: Coach Spark]
 (https://aifitnessbro.vercel.app/?utm_source=chatgpt.com)
 
-[Video with Scratch instructions](https://youtu.be/v-GUbj7DMEE)
-
-<!-- if your project uses scratch, you can reuse any of these instructions (be sure to include CS First alternatives) -->
-## CS First Installation Walkthrough
-[Click here to view instructions](/documents/tutorial%20materials/CS%20FIRST/CS%20First%20Walkthrough.md)
-
-### Getting to the game 
-[Click here to view instructions](/documents/tutorial%20materials/Getting%20to%20the%20Game.md)
 
 ## Usage
 1. Open the app on your computer or your phone.
