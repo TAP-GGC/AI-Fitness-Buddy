@@ -114,8 +114,7 @@ Your repo doesn't have to have every section used below. This is just an example
 [Click here to view instructions](/documents/tutorial%20materials/Getting%20to%20the%20Game.md)
 
 ## Usage
-<i> Describe HOW to use your game. </i> 
-1. Open app on your computer or your phone.
+1. Open the app on your computer or your phone.
 2. Choose your voice coach.
 3. Choose the mode you would like to use.
 4. Enter a prompt in the textbox by typing (or speaking.)
