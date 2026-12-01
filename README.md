@@ -62,7 +62,8 @@ You can select from a range of audiences or a single auidience. Examples:
 
 
 ## :page_with_curl: Project Description
-A more thorough description of your project. Not a full walkthrough, but describe the different sections of your project and the gist of what participants will be doing when interacting with it and what they'll learn.
+
+Coach Spark is an AI-powered fitness coaching application designed to provide personalized fitness guidance while introducing users to artificial intelligence and prompt engineering. The application allows users to interact with a virtual fitness coach, receive tailored workout recommendations, and learn how to improve their prompts through constructive feedback. By integrating generative AI and voice synthesis technologies, Coach Spark creates an engaging and interactive learning experience that demonstrates the practical applications of AI in everyday life. The project aims to make artificial intelligence more accessible while encouraging critical thinking, effective communication, and healthy lifestyle habits by incorporating three modes: Prompt Workshop, Free Mentorship, and Coach Rush.
 
 ## :memo: Publications
 <!-- team members, then professors/advisors. "Name of Publication", event, month and day, year, Georgia Gwinnett College. -->
