@@ -92,10 +92,6 @@ If you're interested in more workshops that utilize Scratch, check out [Space Me
 - ElevenLabs allows developers to integrate AI-generated voices into their applications through its API. In Coach Spark, ElevenLabs converts personalized AI-generated fitness recommendations into spoken responses, creating a more natural and interactive experience for students. It's like having your own virtual personal trainer!
 - Our team chose ElevenLabs for this workshop to make learning prompt engineering more engaging and interactive. By giving Coach Spark a voice, students can hear how their prompts influence personalized fitness recommendations while exploring how different AI technologies can work together to create real-world applications.
 
-<p align="center">
-<img src = "media/technology/block-based language.png" width ="400" height="200">
-</p>
-
 ## Project Setup/Installation 
 
 
