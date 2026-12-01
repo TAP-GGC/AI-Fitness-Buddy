@@ -105,11 +105,9 @@ Wellness Through Adaptive Voice Coaching", Consortium for Computing Sciences in 
 5. Receive feedback and revise your prompt.
 
 ## Short Demo Instructions 
-[Demo Video on how to use our app](https://youtu.be/mA80Aa55t-U)
+[Click here to view a demo of our app, Coach Spark](https://github.com/user-attachments/assets/32635fcd-1c14-4bff-a86a-883d452c7f91)
 
 ## Workshop Instructions 
-[Click here to view workshop walkthrough pdf file](/documents/tutorial%20materials/Scratch%20Workshop%20Walkthrough.pdf)
-
-[Our Game Workshop Video](https://youtu.be/Mtsre0iMStM)
+[Click here to view our workshop walkthrough video](https://youtu.be/XRwKYBoU4vs)
 
 
