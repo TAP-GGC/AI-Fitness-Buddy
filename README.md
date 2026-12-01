@@ -70,18 +70,12 @@ Coach Spark is an AI-powered fitness coaching application designed to provide pe
 1. Team Member, Team Member, Team Member, John Doe, Jane Doe. "A Real Fake Workshop", Fake Event, April 1, 2024, Georgia Gwinnett College.  
 
 ## :open_hands: Outreach
-<i>List the outreach events your team has participated in. </i>
-
-Example:
 
 1. <b>TAP Expo</b>, Oct 8, 2026, Georgia Gwinnett College: to promote the IT field and encourage college students to sign up for TAP.
 2. <b>Super Saturday Series</b> Oct 17, 2026, Georgia Gwinnett College: worked with middle school students to promote IT and STEM careers.
 3. <b>Class Workshops</b>, Nov 2-6, 2026, Georgia Gwinnett College: to promote the IT field to non-IT students.
 
-## :mag_right: Similar Projects
-<i>Use this section to link to a project done in the TAP program that is related in some way to your own. This can be a sister project done during your TAP semester or a TAP project done in the past. Example: </i> 
 
-If you're interested in more workshops that utilize Scratch, check out [Space Mechanic](https://github.com/TAP-GGC/NinjaTurtles)!
 
 ## :computer: Technology
 <i> Replace Scratch with whatever technology you're using and make sure to have a logo of that technology uploaded to the technology folder within the media folder. </i>
