@@ -4,7 +4,7 @@
 <p align="center">
   <img alt="Template Logo" src="media/logos/CoachSparkLogo.jpeg" width="" height="350" />
   <h1 align="center">Coach Spark: Teaching Prompt Engineering through Fitness</h1>
-  <p align="center">A project for ... by team JMJ </p>
+  <p align="center">A project for all by team JMJ </p>
 </p>
 <!-- the emojis are not set in stone! If you'd like you can remove them entirely or select your own from https://gist.github.com/rxaviers/7360908 you are welcome to -->
 
