@@ -88,9 +88,9 @@ If you're interested in more workshops that utilize Scratch, check out [Space Me
   <img alt="Scratch Logo" src = "media/technology/elevenlabs-official-logo.svg" width="200" height="200"/>
 </p>
 
-* [Scratch](https://scratch.mit.edu/) is a block-based programming language developed by the MIT Media Lab as an education tool for children to learn computing in a fun and interactive way.
-* Scratch has drag-and-drop interfaces. Unlike text-based programming language like Java or C where you physically type every line of code, in Scratch, you can drag and drop pre-made codes and organize them into an algorithm. It's like solving a jigsaw puzzle!
-* Explain why your team chose this technology for this workshop.
+* - [ElevenLabs](https://elevenlabs.io/) is an artificial intelligence platform that specializes in generating realistic, human-like speech through text-to-speech, voice cloning, and AI-powered audio technologies.
+- ElevenLabs allows developers to integrate AI-generated voices into their applications through its API. In Coach Spark, ElevenLabs converts personalized AI-generated fitness recommendations into spoken responses, creating a more natural and interactive experience for students. It's like having your own virtual personal trainer!
+- Our team chose ElevenLabs for this workshop to make learning prompt engineering more engaging and interactive. By giving Coach Spark a voice, students can hear how their prompts influence personalized fitness recommendations while exploring how different AI technologies can work together to create real-world applications.
 
 <p align="center">
 <img src = "media/technology/block-based language.png" width ="400" height="200">
