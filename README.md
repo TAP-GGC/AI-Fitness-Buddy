@@ -115,15 +115,14 @@ Your repo doesn't have to have every section used below. This is just an example
 
 ## Usage
 <i> Describe HOW to use your game. </i> 
-Example: 
-1. Press the Left arrow key to move to the left.
-2. Press the Right arrow key to move to the right.
-3. Press the Up arrow key to move up.
-4. Press the Down arrow key to move down.
-5. You may also replace the arrow keys with a Makey Makey. 
+1. Open app on your computer or your phone.
+2. Choose your voice coach.
+3. Choose the mode you would like to use.
+4. Enter a prompt in the textbox by typing (or speaking.)
+5. Receive feedback and revise your prompt.
 
 ## Short Demo Instructions 
-[Demo Video on how to install and play our game](https://youtu.be/mA80Aa55t-U)
+[Demo Video on how to use our app](https://youtu.be/mA80Aa55t-U)
 
 ## Workshop Instructions 
 [Click here to view workshop walkthrough pdf file](/documents/tutorial%20materials/Scratch%20Workshop%20Walkthrough.pdf)
