@@ -39,7 +39,7 @@ You can select from a range of audiences or a single auidience. Examples:
 <!-- Commercial Video stored in the Media folder will be linked here -->
 
 ## [Commercial Video]
-[Commercial Video](https://github.com/user-attachments/assets/ef04e25a-cb7e-4bc4-84c1-57e6c1c80a37)
+[Commercial Video](https://github.com/user-attachments/assets/a8224ac4-8fc0-4d1f-9204-24adce297f35)
 
 <!-- videos can also be dragged and dropped into markdown files if you want them embedded -->
 
