@@ -88,7 +88,7 @@ Wellness Through Adaptive Voice Coaching", Consortium for Computing Sciences in 
   <img alt="Scratch Logo" src = "media/technology/elevenlabs-official-logo.svg" width="200" height="200"/>
 </p>
 
-* - [ElevenLabs](https://elevenlabs.io/) is an artificial intelligence platform that specializes in generating realistic, human-like speech through text-to-speech, voice cloning, and AI-powered audio technologies.
+- [ElevenLabs](https://elevenlabs.io/) is an artificial intelligence platform that specializes in generating realistic, human-like speech through text-to-speech, voice cloning, and AI-powered audio technologies.
 - ElevenLabs allows developers to integrate AI-generated voices into their applications through its API. In Coach Spark, ElevenLabs converts personalized AI-generated fitness recommendations into spoken responses, creating a more natural and interactive experience for students. It's like having your own virtual personal trainer!
 - Our team chose ElevenLabs for this workshop to make learning prompt engineering more engaging and interactive. By giving Coach Spark a voice, students can hear how their prompts influence personalized fitness recommendations while exploring how different AI technologies can work together to create real-world applications.
 
