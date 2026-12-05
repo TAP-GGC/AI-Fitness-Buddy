@@ -32,7 +32,7 @@ You can select from a range of audiences or a single auidience. Examples:
 * <b>Difficulty Level:</b> Beginner
 * <b>Target Audience:</b> K-12, College
 * <b>Duration of Workshop:</b> 20 - 40 Minutes
-* <b>Needed Materials:</b> Materials needed to do your workshop: Presenter Laptop, participant's phone
+* <b>Needed Materials:</b> Presenter Laptop, participant's phone
 * <b>Learning Outcomes:</b> The primary goal of this project is to teach participants AI Prompt Engineering
 * <b>Your Main Technology</b> ElevenLabs
 * [Technology Ambassador Program](https://tapggc.org/) <b>(TAP)</b> is a project-based class that provides a collaborative environment for students to work with their fellow classmates on a semester-long project using technologies of their choice. TAP strives to increase participation in IT through numerous outreach activities and workshops that are designed to showcase the creative and fun side of technology.
