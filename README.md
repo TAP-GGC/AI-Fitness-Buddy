@@ -77,7 +77,7 @@ Wellness Through Adaptive Voice Coaching", Consortium for Computing Sciences in 
 2. <b>Super Saturday Series</b> Oct 17, 2026, Georgia Gwinnett College: worked with middle school students to promote IT and STEM careers.
 3. <b>Class Workshops</b>, Nov 2-6, 2026, Georgia Gwinnett College: Demoed our project to promote the IT field to non-IT students.
 
-
+## 🖥️: Similar Technologies
 
 ## :computer: Technology
 <!-- be sure to use the alt text feature in case anybody viewing your repo is using  screen reader! you want your workshop to be as accessible as possible -->
