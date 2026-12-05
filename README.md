@@ -80,7 +80,6 @@ Wellness Through Adaptive Voice Coaching", Consortium for Computing Sciences in 
 
 
 ## :computer: Technology
-<i> Replace Scratch with whatever technology you're using and make sure to have a logo of that technology uploaded to the technology folder within the media folder. </i>
 <!-- be sure to use the alt text feature in case anybody viewing your repo is using  screen reader! you want your workshop to be as accessible as possible -->
 <p align="center">
   <img alt="Scratch Logo" src = "media/technology/elevenlabs-official-logo.svg" width="200" height="200"/>
