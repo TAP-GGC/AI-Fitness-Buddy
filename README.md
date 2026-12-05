@@ -31,7 +31,7 @@ You can select from a range of audiences or a single auidience. Examples:
 -->
 * <b>Difficulty Level:</b> Beginner
 * <b>Target Audience:</b> K-12, College
-* <b>Duration of Workshop:</b> How long your workshop takes: 20 - 40 Minutes
+* <b>Duration of Workshop:</b> 20 - 40 Minutes
 * <b>Needed Materials:</b> Materials needed to do your workshop: Presenter Laptop, participant's phone
 * <b>Learning Outcomes:</b> The primary goal of this project is to teach participants AI Prompt Engineering
 * <b>Your Main Technology</b> ElevenLabs
