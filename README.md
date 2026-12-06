@@ -39,7 +39,7 @@ You can select from a range of audiences or a single auidience. Examples:
 <!-- Commercial Video stored in the Media folder will be linked here -->
 
 ## [Commercial Video]
-[Commercial Video](https://github.com/user-attachments/assets/5b3534a8-098e-4735-ae75-123c8056470e)
+Coach_Spark_Hype_Video_More_App.mp4
 
 <!-- videos can also be dragged and dropped into markdown files if you want them embedded -->
 
