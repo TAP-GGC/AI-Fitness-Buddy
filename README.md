@@ -77,9 +77,9 @@ Wellness Through Adaptive Voice Coaching", [Consortium for Computing Sciences in
 3. <b>Class Workshops</b>, Nov 2-6, 2026, Georgia Gwinnett College: Demoed our project to promote the IT field to non-IT students.
 
 ## :desktop_computer: Similar Technologies
-1. AI Diva: https://tapggc.org/projects/2025/spring/ai-diva/
-2. Artify AI: https://tapggc.org/projects/2025/spring/artify-ai/
-3. Pi-AI: https://tapggc.org/projects/2026/spring/pi---ai/
+1. [AI Diva](https://tapggc.org/projects/2025/spring/ai-diva/)
+2. [Artify AI](https://tapggc.org/projects/2025/spring/artify-ai/)
+3. [Pi-AI](https://tapggc.org/projects/2026/spring/pi---ai/)
 
 ## :computer: Technology
 <!-- be sure to use the alt text feature in case anybody viewing your repo is using  screen reader! you want your workshop to be as accessible as possible -->
