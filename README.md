@@ -111,8 +111,8 @@ Click the image below to watch a demo for the project <br>
 
 ##  Workshop instructions
 
-* Workshop Presentation Slides [PDF](<documents/workshop materials/CoachSparkWorkshopSlidesTAP.pdf)
+* Workshop Presentation Slides [PDF](<documents/workshop%20materials/CoachSparkWorkshopSlidesTAP.pdf)
 * Workshop video: Click the image below to view our workshop walkthrough video <br> [<img align="center" src= "media/CoachSparkWorkshopImage.png" width="400" height="">](https://archive.org/details/coach-spark-workshop-tap )
-* Workshop questions [List](documents/workshop materials/Fitness%20Questions.pdf)
+* Workshop questions [List](documents/workshop%20materials/Fitness%20Questions.pdf)
 
 
