@@ -106,13 +106,13 @@ Coach Spark is an AI-powered fitness coaching application designed to provide pe
 
 ## Short Demo Instructions
 Click the image below to watch a demo for the project <br>
-[<img align="center" src= "media/CoachSparkDemolImage.png" width="400" height="">](https://archive.org/details/coach-spark-demo-tap )
+[<img align="center" src= "media/CoachSparkDemoImage.png" width="400" height="">](https://archive.org/details/coach-spark-demo-tap )
 
 
 ##  Workshop instructions
 
 * Workshop Presentation Slides [PDF](<documents/workshop materials/CoachSparkWorkshopSlidesTAP.pdf)
-* Workshop video: Click the image below to view our workshop walkthrough video <br> [<img align="center" src= "media/CoachSparkWorkshoplImage.png" width="400" height="">](https://archive.org/details/coach-spark-workshop-tap )
+* Workshop video: Click the image below to view our workshop walkthrough video <br> [<img align="center" src= "media/CoachSparkWorkshopImage.png" width="400" height="">](https://archive.org/details/coach-spark-workshop-tap )
 * Workshop questions [List](documents/workshop materials/Fitness%20Questions.pdf)
 
 
