@@ -67,8 +67,7 @@ Coach Spark is an AI-powered fitness coaching application designed to provide pe
 
 ## :memo: Publications
 <!-- team members, then professors/advisors. "Name of Publication", event, month and day, year, Georgia Gwinnett College. -->
-- Joshua Zepeda, Myran Fonrose, Jamaal Simmons "AI Fitness Buddy: Bridging AI Literacy and Physical
-Wellness Through Adaptive Voice Coaching", [Consortium for Computing Sciences in Colleges](https://ccsc.org/southeastern/conference.php?year=2026), October 23-24, 2026, East Tennessee State University, TN, USA.
+- Joshua Zepeda, Myran Fonrose, Jamaal Simmons "AI Fitness Buddy: Bridging AI Literacy and Physical Wellness Through Adaptive Voice Coaching", [Consortium for Computing Sciences in Colleges](https://ccsc.org/southeastern/conference.php?year=2026),(CCSC:SE 2026), October 23-24, 2026, East Tennessee State University, TN, USA.  [Poster](documents/publications/TAP%20Poster%20-%20Coach%20Spark.png), [Abstract](documents/publications/AI%20Fitness%20Coach%20Abstract%20Team%20JMJ.pdf)
 
 ## :open_hands: Outreach
 
