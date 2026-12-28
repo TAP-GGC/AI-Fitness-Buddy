@@ -72,7 +72,7 @@ Coach Spark is an AI-powered fitness coaching application designed to provide pe
 ## :open_hands: Outreach
 
 1. <b>TAP Expo</b>, Oct 8, 2026, Georgia Gwinnett College: Demoed our project to promote the IT field and encourage college students to sign up for TAP.
-2. <b>Super Saturday Series</b> Oct 17, 2026, Georgia Gwinnett College: worked with middle school students to promote IT and STEM careers.
+2. <b>Super Saturday Series (S3)</b>, Oct 17, 2026, Georgia Gwinnett College: worked with middle school students to promote IT and STEM careers.
 3. <b>Class Workshops</b>, Nov 2-6, 2026, Georgia Gwinnett College: Demoed our project to promote the IT field to non-IT students.
 
 ## :desktop_computer: Similar Technologies
@@ -94,8 +94,7 @@ Coach Spark is an AI-powered fitness coaching application designed to provide pe
 
 
 ### Opening our app
-[Click here to open our app: Coach Spark]
-(https://aifitnessbro.vercel.app/?utm_source=chatgpt.com)
+[Click here to open our app: Coach Spark](https://aifitnessbro.vercel.app/)
 
 
 ## Usage
@@ -105,10 +104,15 @@ Coach Spark is an AI-powered fitness coaching application designed to provide pe
 4. Enter a prompt in the textbox by typing (or speaking.)
 5. Receive feedback and revise your prompt.
 
-## Short Demo Instructions 
-[Click here to view a demo of our app, Coach Spark](https://github.com/user-attachments/assets/32635fcd-1c14-4bff-a86a-883d452c7f91)
+## Short Demo Instructions
+Click the image below to watch a demo for the project <br>
+[<img align="center" src= "media/CoachSparkDemolImage.png" width="400" height="">](https://archive.org/details/coach-spark-demo-tap )
 
-## Workshop Instructions 
-[Click here to view our workshop walkthrough video](https://youtu.be/XRwKYBoU4vs)
+
+##  Workshop instructions
+
+* Workshop Presentation Slides [PDF](<documents/workshop materials/CoachSparkWorkshopSlidesTAP.pdf)
+* Workshop video: Click the image below to view our workshop walkthrough video <br> [<img align="center" src= "media/CoachSparkWorkshoplImage.png" width="400" height="">](https://archive.org/details/coach-spark-workshop-tap )
+* Workshop questions [List](documents/workshop materials/Fitness%20Questions.pdf)
 
 
