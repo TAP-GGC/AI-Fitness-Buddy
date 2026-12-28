@@ -38,10 +38,10 @@ You can select from a range of audiences or a single auidience. Examples:
 * [Technology Ambassador Program](https://tapggc.org/) <b>(TAP)</b> is a project-based class that provides a collaborative environment for students to work with their fellow classmates on a semester-long project using technologies of their choice. TAP strives to increase participation in IT through numerous outreach activities and workshops that are designed to showcase the creative and fun side of technology.
 <!-- Commercial Video stored in the Media folder will be linked here -->
 
-## [Commercial Video]
-Coach_Spark_Hype_Video_More_App.mp4
+### Commercial Video 
+Click the image below to watch a 30 second commercial for the project <br> <br>
+[<img align="center" src= "media/CoachSparkCommercialImage.png" width="400" height="">](https://archive.org/details/coach-spark-commercial-tap )
 
-<!-- videos can also be dragged and dropped into markdown files if you want them embedded -->
 
 ## :pencil2: Team: JMJ
 
@@ -58,7 +58,7 @@ Coach_Spark_Hype_Video_More_App.mp4
 ## :mortar_board: Advisors
 <!-- name of the two professors overseeing your TAP class -->
 * Dr. Cindy Robertson
-* Dr. Anca
+* Dr. Anca Doloc-Mihu
 
 
 ## :page_with_curl: Project Description
